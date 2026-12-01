@@ -16,6 +16,7 @@ import { HttpClientModule } from '@angular/common/http';
 import { FooterComponent } from './footer/footer.component';
 import { ProductDetailsComponent } from './product-details/product-details.component';
 import { HeaderComponent } from './header/header.component';
+import { ContactComponent } from './contact/contact.component';
 
 
 
@@ -37,6 +38,8 @@ import { HeaderComponent } from './header/header.component';
     HttpClientModule,
     FooterComponent,
         HeaderComponent,
+            ContactComponent,
+
 
 
 
